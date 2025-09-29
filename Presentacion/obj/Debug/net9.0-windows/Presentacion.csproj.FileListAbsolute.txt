@@ -1,0 +1,6 @@
+C:\Users\Alejandro Moreno\OneDrive\Escritorio\PASCUAL_BRAVO\SEMESTRE 4\HERRAMIENTAS DE PROGRAMACION lll\Pantallas_Sistema_facturación_MULTICAPA\Presentacion\obj\Debug\net9.0-windows\Presentacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alejandro Moreno\OneDrive\Escritorio\PASCUAL_BRAVO\SEMESTRE 4\HERRAMIENTAS DE PROGRAMACION lll\Pantallas_Sistema_facturación_MULTICAPA\Presentacion\obj\Debug\net9.0-windows\Presentacion.AssemblyInfoInputs.cache
+C:\Users\Alejandro Moreno\OneDrive\Escritorio\PASCUAL_BRAVO\SEMESTRE 4\HERRAMIENTAS DE PROGRAMACION lll\Pantallas_Sistema_facturación_MULTICAPA\Presentacion\obj\Debug\net9.0-windows\Presentacion.AssemblyInfo.cs
+C:\Users\Alejandro Moreno\OneDrive\Escritorio\PASCUAL_BRAVO\SEMESTRE 4\HERRAMIENTAS DE PROGRAMACION lll\Pantallas_Sistema_facturación_MULTICAPA\Presentacion\obj\Debug\net9.0-windows\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro Moreno\OneDrive\Escritorio\PASCUAL_BRAVO\SEMESTRE 4\HERRAMIENTAS DE PROGRAMACION lll\Pantallas_Sistema_facturación_MULTICAPA\Presentacion\obj\Debug\net9.0-windows\Presentacion.sourcelink.json
+C:\Users\Alejandro Moreno\OneDrive\Escritorio\PASCUAL_BRAVO\SEMESTRE 4\HERRAMIENTAS DE PROGRAMACION lll\Pantallas_Sistema_facturación_MULTICAPA\Presentacion\obj\Debug\net9.0-windows\Presentacion.csproj.AssemblyReference.cache
